@@ -1,0 +1,25 @@
+# Database configuration (contains sensitive credentials)
+db.php
+
+# SQL files with potential sensitive data
+*.sql
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+error_log
+
+# Temporary files
+*.tmp
+*.temp
+
